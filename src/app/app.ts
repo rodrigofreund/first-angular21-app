@@ -1,15 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { Header } from './header/header';
-import { User } from './user/user';
 import { DUMMY_USERS } from './user/dummy-users';
-import { TaksComponent } from "./taks/taks";
 import { UserVo } from './user/user.model';
 
 @Component({
   selector: 'app-root',
-  imports: [Header, User, TaksComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
+  standalone: false
 })
 export class App {
 
